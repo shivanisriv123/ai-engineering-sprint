@@ -51,4 +51,4 @@ When you sit down tonight, send Luna "starting", then:
 - **Then** — commit + push both files, and send Luna the evidence:
   self-checks passing (x/8), notes done or not, push confirmed
 
-That's Day 1 fully closed. Nothing else tonight.
+That's Day 1 fully closed. Nothing else for tonight.
